@@ -1,0 +1,17 @@
+{
+	
+	"url": "{{connection.baseUrl}}/createdocument",     
+	"method": "POST",
+	"headers": {
+		"Accept": "application/json",
+		"Authorization": "Bearer {{connection.apikey}}"
+		},                         
+	"qs": {
+
+	},                              
+	"body": "{{omit(parameters, 'id')}}",  
+	"response": {
+		"GoogleDocURL": "{{google}}",
+		"PDFURL":"{{}}" 
+	}
+}

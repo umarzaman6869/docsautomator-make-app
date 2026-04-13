@@ -1,0 +1,15 @@
+[
+	{
+		"label": "DocsAutomator",
+		"modules": [
+			"createDocument"
+		]
+	},
+	{
+		"label": "Other",
+		"modules": [
+			"createDocumentAirtable",
+			"createDocumentGoogleSheets"
+		]
+	}
+]

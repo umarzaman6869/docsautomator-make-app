@@ -1,0 +1,218 @@
+{
+    "fileVersion": 1,
+    "generalCodeFiles": {
+        "base": "general/base.iml.json",
+        "common": "general/common.json",
+        "readme": "README.md",
+        "groups": "modules/groups.json"
+    },
+    "components": {
+        "connection": {
+            "connection1": {
+                "label": "Connection",
+                "connectionType": "basic",
+                "codeFiles": {
+                    "communication": "connections/connection1/connection1.communication.iml.json",
+                    "params": "connections/connection1/connection1.params.iml.json",
+                    "common": "connections/connection1/connection1.common.json"
+                }
+            }
+        },
+        "module": {
+            "createDocument": {
+                "label": "Create Document Api",
+                "description": "Generates a document from a selected DocsAutomator automation template by mapping placeholder values",
+                "moduleType": "action",
+                "actionCrud": null,
+                "connection": "connection1",
+                "altConnection": null,
+                "codeFiles": {
+                    "communication": "modules/create-document/create-document.communication.iml.json",
+                    "staticParams": "modules/create-document/create-document.static-params.iml.json",
+                    "mappableParams": "modules/create-document/create-document.mappable-params.iml.json",
+                    "interface": "modules/create-document/create-document.interface.iml.json",
+                    "samples": "modules/create-document/create-document.samples.iml.json",
+                    "scope": "modules/create-document/create-document.scope.iml.json"
+                }
+            },
+            "createDocumentAirtable": {
+                "label": "Create Document from Airtable",
+                "description": "Generate a PDF or Google Doc using a DocsAutomator automation connected to Airtable. Provide the Airtable Record ID to fill the template.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "connection1",
+                "altConnection": null,
+                "codeFiles": {
+                    "communication": "modules/create-document-airtable/create-document-airtable.communication.iml.json",
+                    "staticParams": "modules/create-document-airtable/create-document-airtable.static-params.iml.json",
+                    "mappableParams": "modules/create-document-airtable/create-document-airtable.mappable-params.iml.json",
+                    "interface": "modules/create-document-airtable/create-document-airtable.interface.iml.json",
+                    "samples": "modules/create-document-airtable/create-document-airtable.samples.iml.json",
+                    "scope": "modules/create-document-airtable/create-document-airtable.scope.iml.json"
+                }
+            },
+            "createDocumentGoogleSheets": {
+                "label": "Create Document from Google Sheets",
+                "description": "Create a document by mapping values from Google Sheets into your DocsAutomator template placeholders.",
+                "moduleType": "action",
+                "actionCrud": "create",
+                "connection": "connection1",
+                "altConnection": null,
+                "codeFiles": {
+                    "communication": "modules/create-document-google-sheets/create-document-google-sheets.communication.iml.json",
+                    "staticParams": "modules/create-document-google-sheets/create-document-google-sheets.static-params.iml.json",
+                    "mappableParams": "modules/create-document-google-sheets/create-document-google-sheets.mappable-params.iml.json",
+                    "interface": "modules/create-document-google-sheets/create-document-google-sheets.interface.iml.json",
+                    "samples": "modules/create-document-google-sheets/create-document-google-sheets.samples.iml.json",
+                    "scope": "modules/create-document-google-sheets/create-document-google-sheets.scope.iml.json"
+                }
+            }
+        },
+        "function": {
+            "DynamicPlaceholders": {
+                "codeFiles": {
+                    "code": "functions/dynamic-placeholders/dynamic-placeholders.code.js",
+                    "test": "functions/dynamic-placeholders/dynamic-placeholders.test.js"
+                }
+            },
+            "FilterAutomationsAirtable": {
+                "codeFiles": {
+                    "code": "functions/filter-automations-airtable/filter-automations-airtable.code.js",
+                    "test": "functions/filter-automations-airtable/filter-automations-airtable.test.js"
+                }
+            },
+            "FilterAutomationsApi": {
+                "codeFiles": {
+                    "code": "functions/filter-automations-api/filter-automations-api.code.js",
+                    "test": "functions/filter-automations-api/filter-automations-api.test.js"
+                }
+            },
+            "FilterAutomationsgooglesheet": {
+                "codeFiles": {
+                    "code": "functions/filter-automationsgooglesheet/filter-automationsgooglesheet.code.js",
+                    "test": "functions/filter-automationsgooglesheet/filter-automationsgooglesheet.test.js"
+                }
+            }
+        },
+        "rpc": {
+            "AirtableonlyRPC": {
+                "label": "Airtable Automations",
+                "connection": "connection1",
+                "altConnection": null,
+                "codeFiles": {
+                    "communication": "rpcs/airtableonly-rpc/airtableonly-rpc.communication.iml.json",
+                    "params": "rpcs/airtableonly-rpc/airtableonly-rpc.params.iml.json"
+                }
+            },
+            "GooglesheetAutomation": {
+                "label": "Google sheet Automation",
+                "connection": "connection1",
+                "altConnection": null,
+                "codeFiles": {
+                    "communication": "rpcs/googlesheet-automation/googlesheet-automation.communication.iml.json",
+                    "params": "rpcs/googlesheet-automation/googlesheet-automation.params.iml.json"
+                }
+            },
+            "listAutomations": {
+                "label": "Api Automation",
+                "connection": "connection1",
+                "altConnection": null,
+                "codeFiles": {
+                    "communication": "rpcs/list-automations/list-automations.communication.iml.json",
+                    "params": "rpcs/list-automations/list-automations.params.iml.json"
+                }
+            },
+            "placeholders": {
+                "label": "Placeholders",
+                "connection": "connection1",
+                "altConnection": null,
+                "codeFiles": {
+                    "communication": "rpcs/placeholders/placeholders.communication.iml.json",
+                    "params": "rpcs/placeholders/placeholders.params.iml.json"
+                }
+            },
+            "placeholdersforairtable": {
+                "label": "Place holders for Airtable ",
+                "connection": "connection1",
+                "altConnection": null,
+                "codeFiles": {
+                    "communication": "rpcs/placeholdersforairtable/placeholdersforairtable.communication.iml.json",
+                    "params": "rpcs/placeholdersforairtable/placeholdersforairtable.params.iml.json"
+                }
+            }
+        },
+        "webhook": {}
+    },
+    "origins": [
+        {
+            "label": "Origin",
+            "baseUrl": "https://eu1.make.com/api",
+            "appId": "docsautomator-r56l1n",
+            "appVersion": 1,
+            "idMapping": {
+                "connection": [
+                    {
+                        "local": "connection1",
+                        "remote": "docsautomator-r56l1n"
+                    }
+                ],
+                "module": [
+                    {
+                        "local": "createDocument",
+                        "remote": "createDocument"
+                    },
+                    {
+                        "local": "createDocumentAirtable",
+                        "remote": "createDocumentAirtable"
+                    },
+                    {
+                        "local": "createDocumentGoogleSheets",
+                        "remote": "createDocumentGoogleSheets"
+                    }
+                ],
+                "function": [
+                    {
+                        "local": "DynamicPlaceholders",
+                        "remote": "DynamicPlaceholders"
+                    },
+                    {
+                        "local": "FilterAutomationsAirtable",
+                        "remote": "FilterAutomationsAirtable"
+                    },
+                    {
+                        "local": "FilterAutomationsApi",
+                        "remote": "FilterAutomationsApi"
+                    },
+                    {
+                        "local": "FilterAutomationsgooglesheet",
+                        "remote": "FilterAutomationsgooglesheet"
+                    }
+                ],
+                "rpc": [
+                    {
+                        "local": "AirtableonlyRPC",
+                        "remote": "AirtableonlyRPC"
+                    },
+                    {
+                        "local": "GooglesheetAutomation",
+                        "remote": "GooglesheetAutomation"
+                    },
+                    {
+                        "local": "listAutomations",
+                        "remote": "listAutomations"
+                    },
+                    {
+                        "local": "placeholders",
+                        "remote": "placeholders"
+                    },
+                    {
+                        "local": "placeholdersforairtable",
+                        "remote": "placeholdersforairtable"
+                    }
+                ],
+                "webhook": []
+            },
+            "apikeyFile": "../.secrets/apikey"
+        }
+    ]
+}

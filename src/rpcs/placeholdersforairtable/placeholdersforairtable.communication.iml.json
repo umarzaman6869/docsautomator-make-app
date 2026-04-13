@@ -1,0 +1,19 @@
+{
+	"url": "https://api.docsautomator.co/listPlaceholdersV2",
+	"method": "GET",
+	"qs": {
+
+		"documentid": "{{parameters.documentid}}",
+		"documentname": "{{parameters.documentname}}"
+	},
+	"body": {},
+	"headers": {
+         "Authorization":  "{{connection.apiKey}}",
+		 "Accept": "application/json"
+		
+	},
+	"response": {
+		"iterate": "{{body}}"
+		
+	}
+}

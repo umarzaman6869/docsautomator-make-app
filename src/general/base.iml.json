@@ -1,0 +1,14 @@
+{
+  "baseUrl": "https://api.docsautomator.co",
+  "headers": {
+    "Authorization": "Bearer {{connection.apiKey}}"
+    },
+  "response": {
+    "error": {
+      "message": "[{{statusCode}}] {{body.error || body.message || 'Unknown error'}}"
+    }
+  },
+  "log": {
+    "sanitize": ["request.headers.authorization"]
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "url": "https://api.docsautomator.co/listPlaceholdersV2",
+ "method": "GET",
+ "headers": {
+   "Authorization": "Bearer {{connection.apiKey}}",
+   "Accept": "application/json"
+ },
+ "qs": {
+   "automationId": "{{parameters.documentId}}"
+ },
+
+   "response": {
+     "output": "{{DynamicPlaceholders(body.placeholders)}}"
+  
+ },
+  "log": {
+    "sanitize": [ "request.headers.Authorization" ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "url": "https://api.docsautomator.co/automations",
+  "method": "GET",
+  "headers": {
+    "Authorization": "Bearer {{connection.apiKey}}",
+    "Accept": "application/json"
+  },
+  "response": {
+    "iterate": "{{FilterAutomationsApi(body.automations)}}",
+    
+       "output": {
+      "label": "{{item.title}}",
+      "value": "{{item._id}}",
+      "dataSource": "{{item.dataSource.name}}",
+       "Whole Body":"{{body.automations}}"
+
+         }
+  },
+  "log": {
+    "sanitize": ["request.headers.Authorization"]
+  }
+}
+

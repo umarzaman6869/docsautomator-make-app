@@ -1,0 +1,13 @@
+
+[
+  {
+    "name": "documentId",
+    "label": "Document / Automation",
+    "type": "select",
+    "required": true,
+    "options": {
+      "store": "rpc://listAutomations",
+      "nested": "rpc://placeholders" // <— slug must match the RPC!
+    }
+  }
+]

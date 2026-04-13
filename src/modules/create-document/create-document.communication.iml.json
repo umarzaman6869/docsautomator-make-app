@@ -1,0 +1,30 @@
+{
+  "url": "{{connection.baseurl}}/createDocument",
+  "method": "POST",
+  "headers": { "Content-Type": "application/json",
+    "Authorization": "Bearer {{connection.apiKey}}",
+    "Accept": "application/json"
+
+  },
+
+  "body": {
+    "docId": "{{parameters.documentId}}",
+    "documentName": "{{parameters.documentName}}",
+    "recId": "{{parameters.recId}}",
+    "taskId": "{{parameters.taskId}}",
+    "data": "{{parameters.data}}"
+  },
+  "response": {
+    "output": {
+      "pdfUrl": "{{body.pdfUrl}}",
+      "googleDocUrl": "{{body.googleDocUrl}}",
+      "savePdfGoogleDriveFolderId": "{{body.savePdfGoogleDriveFolderId}}",
+      "message": "{{body.message}}",
+      "success": "{{body.success}}"
+    },
+    "error": {
+      "message": "[{{statusCode}}] {{body.message || body.error || 'Unknown error'}}"
+    }
+  }
+}
+

@@ -1,0 +1,18 @@
+[
+  {
+    "name": "documentId",
+    "label": "Document / Automation",
+    "type": "select",
+    "required": true,
+    "options": {
+      "store": "rpc://AirtableonlyRPC"
+      }
+  },
+  {
+		"name": "recId",        
+		"type": "text",  
+		"label": "Airtable recId",  
+		"required": true     	
+    }
+
+]

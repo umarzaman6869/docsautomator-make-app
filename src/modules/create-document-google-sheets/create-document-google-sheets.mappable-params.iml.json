@@ -1,0 +1,18 @@
+[
+	{
+		"name": "documentId",
+		"label": "Document / Automation",
+		"type": "select",
+		"required": true,
+		"options": {
+			"store": "rpc://GooglesheetAutomation"
+		}
+	},
+	{
+		"name": "row number",
+		"label": "Row Number",
+		"required": true,
+		"type": "text"
+
+	}
+]
